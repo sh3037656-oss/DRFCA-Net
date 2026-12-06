@@ -13,3 +13,7 @@ authors:
     family-names: "Sakib"
   - given-names: "Dristi"
     family-names: "Datta"
+
+repository-code: "https://github.com/sh3037656-oss/DRFCA-Net"
+url: "https://github.com/sh3037656-oss/DRFCA-Net"
+version: "1.0.0"
