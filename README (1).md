@@ -1,4 +1,5 @@
 # DRFCA-Net
+[![CPU model smoke tests](https://github.com/sh3037656-oss/DRFCA-Net/actions/workflows/smoke.yml/badge.svg)](https://github.com/sh3037656-oss/DRFCA-Net/actions/workflows/smoke.yml)
 
 **Degradation-guided residual correction for blind remote sensing image super-resolution**
 
