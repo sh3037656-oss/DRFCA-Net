@@ -1,0 +1,61 @@
+{
+  "source_scenes": 90,
+  "cases": 2160,
+  "dataset": "NWPU-RESISC45",
+  "kernel_parameters": {
+    "K1": [
+      0.15,
+      2.5,
+      0
+    ],
+    "K2": [
+      0.6,
+      1.5,
+      18
+    ],
+    "K3": [
+      1.7,
+      3.0,
+      60
+    ],
+    "K4": [
+      1.2,
+      2.4,
+      90
+    ],
+    "K5": [
+      1.3,
+      3.2,
+      120
+    ],
+    "K6": [
+      1.1,
+      3.1,
+      144
+    ],
+    "K7": [
+      3.6,
+      2.9,
+      60
+    ],
+    "K8": [
+      3.8,
+      3.8,
+      180
+    ]
+  },
+  "noise_raw8": [
+    0,
+    5,
+    15
+  ],
+  "scale": 4,
+  "downsampling": "torch bicubic antialias=True",
+  "padding": "reflect",
+  "input_range": "0..1 clamped",
+  "noise": "deterministic gaussian per scene x kernel x noise",
+  "lr_array_sha256": "5f2092a6486ea63c1e379a42c315e6b7d32b66f43e8ea431f63239fc1c187280",
+  "hr_array_sha256": "fcf1193f440c5f9ec2e240f8de8fd86716ef75e3a7039f4a55323fdd99c9813b",
+  "historical_table7_lr_bitwise_identical": "NOT_ESTABLISHED",
+  "warning": "New locked experimental cohort; do not pool with historical Table 7/9."
+}

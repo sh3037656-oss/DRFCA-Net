@@ -1,0 +1,28 @@
+PASS track_n_fca_x2_A strict finite inference
+PASS track_n_fca_x2_B strict finite inference
+PASS track_h_fca_x2_A strict finite inference
+PASS track_h_fca_x2_B strict finite inference
+PASS track_h_fca_x3_A strict finite inference
+PASS track_h_fca_x3_B strict finite inference
+PASS track_h_fca_x4_A strict finite inference
+PASS track_h_fca_x4_B strict finite inference
+PASS track_h_base_x2 strict finite inference
+PASS track_h_base_x3 strict finite inference
+PASS track_h_base_x4 strict finite inference
+PASS ablation_F_FULL_A strict finite inference
+PASS ablation_F_FULL_B strict finite inference
+PASS ablation_A1_UNIFORM_A strict finite inference
+PASS ablation_A1_UNIFORM_B strict finite inference
+PASS ablation_A2_NO_DISAGREE_A strict finite inference
+PASS ablation_A2_NO_DISAGREE_B strict finite inference
+PASS ablation_A3_NO_STACK_A strict finite inference
+PASS ablation_A3_NO_STACK_B strict finite inference
+PASS ablation_A4_NO_FORWARD_A strict finite inference
+PASS ablation_A4_NO_FORWARD_B strict finite inference
+PASS ablation_A5_NO_FILM_A strict finite inference
+PASS ablation_A5_NO_FILM_B strict finite inference
+PASS ablation_A6_NO_DER_A strict finite inference
+PASS ablation_A6_NO_DER_B strict finite inference
+MISSING track_n_base_x4 external_required
+MISSING track_n_fca_x4_A external_required
+MISSING track_n_fca_x4_B external_required

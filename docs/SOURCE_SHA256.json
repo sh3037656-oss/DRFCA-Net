@@ -1,0 +1,10 @@
+{
+  "GDRNet_FCA_ABLATION_V2_PATCH.py": "28a383d8ff30c2b591cb3ddfc78452fb82ef9fd708654fb1971df4777e378eb7",
+  "gdrnet_fca_model_v1.py": "dbc1d6a91383c676a89c512cb290860c1b711080592c27805901a754c69d443e",
+  "gdrnet_fca_model_x2_v1.py": "0700443f3cd61297f31a549085ae198a1b16ea50ab7143a2dd98ba8b84939ee9",
+  "gdrnet_fca_model_x3_v1.py": "9da3507fdbae656921d1f6672c9f679a715ad2b0fb44182c732ba8777fbd53b9",
+  "gdrnet_r_model_v1.py": "421d5f7e78e6ea2d66d55dede1283df31a9faf8636535b31980c08350abba62a",
+  "gdrnet_r_model_x2_v1.py": "7dc4ba6da9a63796bef1796a9cec6c93f2f5d3c770633127b5c7a80ba7714d87",
+  "gdrnet_r_model_x3_v1.py": "0b8f7730b4759e8df38c99f7e72d9b10874fdc153f2b7bc711f63c7701bd3c2a",
+  "nwpu_parity_ops_v1.py": "c59fbe082865a17553911297374cdcc42254edbbf50059748122cce7756114f4"
+}

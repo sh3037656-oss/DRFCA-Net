@@ -1,0 +1,12 @@
+-r requirements.txt
+# Recorded Kaggle versions are listed in results/*/ENVIRONMENT.json.
+pandas==2.3.3
+opensr-test==1.3.3
+scipy
+scikit-image
+matplotlib
+datasets
+pyarrow
+tqdm
+ipython
+jupyter

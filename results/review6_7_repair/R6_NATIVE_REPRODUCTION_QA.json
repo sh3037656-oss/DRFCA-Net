@@ -1,0 +1,9 @@
+{
+  "paired_historical_rows": 476,
+  "max_absolute_difference": {
+    "PSNR_RGB": 7.105427357601002e-15,
+    "SSIM_RGB": 1.1102230246251565e-16,
+    "MAE_RGB": 9.71445146547012e-17
+  },
+  "mask_and_hr_original_hashes_unavailable": true
+}

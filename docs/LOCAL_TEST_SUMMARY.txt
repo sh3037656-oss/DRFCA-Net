@@ -1,0 +1,5 @@
+Environment: Python 3.13, torch 2.10.0+cpu.
+CPU tests: 2/2 passed (all three scales and both model types, parameter counts and x4 zero-initialization).
+32/32 original checkpoint files verified and strictly loaded with weights_only=True; finite CPU inference passed. All seven recovered joint-model checkpoints match 420 archived per-image evaluation records each and contain completed_step=target_step=18667. All three recovered x4 Track N checkpoints match the independent Kaggle expected hashes.
+CLI tested with a synthetic 24 x 20 RGB image: output 96 x 80, finite.
+Notebook structure and Python syntax validated; GitHub Actions and full training/evaluation not rerun.

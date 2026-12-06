@@ -1,0 +1,16 @@
+{
+  "F_FULL_A": true,
+  "F_FULL_B": true,
+  "A1_UNIFORM_A": true,
+  "A1_UNIFORM_B": true,
+  "A2_NO_DISAGREE_A": true,
+  "A2_NO_DISAGREE_B": true,
+  "A3_NO_STACK_A": true,
+  "A3_NO_STACK_B": true,
+  "A4_NO_FORWARD_A": true,
+  "A4_NO_FORWARD_B": true,
+  "A5_NO_FILM_A": true,
+  "A5_NO_FILM_B": true,
+  "A6_NO_DER_A": true,
+  "A6_NO_DER_B": true
+}

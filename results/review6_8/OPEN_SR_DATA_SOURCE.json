@@ -1,0 +1,22 @@
+{
+  "package_version": "1.3.3",
+  "load_calls": [
+    "naip",
+    "spot",
+    "spain_crops",
+    "spain_urban"
+  ],
+  "data_repo": "isp-uv-es/opensr-test",
+  "band_order_L2A": [
+    3,
+    2,
+    1
+  ],
+  "band_order_HRharm": [
+    0,
+    1,
+    2
+  ],
+  "normalization": 10000,
+  "identity": "original 119 ROI/LR hashes; historical HR/mask hashes unavailable"
+}

@@ -1,0 +1,37 @@
+{
+  "NWPU": {
+    "train_count": 2250,
+    "eval_count": 90,
+    "classes": 45,
+    "train_manifest_sha256": "58e7763b5573eba899a390e9e63177ad1ad5fa516adf5c29861d0059aaf9a979",
+    "eval_manifest_sha256": "86517aa6781a5ad4b88645a21c577a3b11d23d407579640540c7624c572e03e6",
+    "train_contract_hash_match": true,
+    "eval_archive_byte_match": true,
+    "train_source": "01_RCAN_X2_X3_ARCHIVED_EVIDENCE/SCALES/X2/ORIGINAL/01_RCAN_X2/RCAN_X2_FINAL_STEP18667/manifests/nwpu_train2250.csv",
+    "train_eval_shared_hashes": 0,
+    "train_eval_shared_ids": 0,
+    "train_duplicate_hash_rows": 0,
+    "eval_duplicate_hash_rows": 0
+  },
+  "CLRS": {
+    "train_count": 1250,
+    "eval_count": 50,
+    "classes": 25,
+    "train_manifest_sha256": "1d515fd7cfdde3c5760bcdb5cb545d6f21c1aeb5ad3f1fd49ab2843f86e6ee02",
+    "eval_manifest_sha256": "2da532aaab2253c8fd8723531a169e4684139f77547ec8f7ae27a6c9a94870e1",
+    "train_contract_hash_match": true,
+    "eval_archive_byte_match": true,
+    "train_source": "01_RCAN_X2_X3_ARCHIVED_EVIDENCE/SCALES/X2/ORIGINAL/01_RCAN_X2/RCAN_X2_FINAL_STEP18667/manifests/clrs_train1250.csv",
+    "train_eval_shared_hashes": 0,
+    "train_eval_shared_ids": 0,
+    "train_duplicate_hash_rows": 0,
+    "eval_duplicate_hash_rows": 0,
+    "repair_identity_rows_matched": 1250
+  },
+  "limitations": [
+    "Manifest identity verified; original image bytes were not re-read in this update.",
+    "NWPU hashes are file-content hashes; CLRS hashes use the archived RGB convention. Zero overlap here does not establish geographic or perceptual independence.",
+    "Designated development manifests (225 NWPU, 125 CLRS) and complete joint 3500-image manifest/cache are not included in this update.",
+    "Exact dataset revisions and full retraining remain unverified."
+  ]
+}
