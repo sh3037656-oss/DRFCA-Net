@@ -42,7 +42,7 @@ Download the checkpoint archives from [v1.0.0 — Pretrained Models](https://git
 | Ablation | ×4, Seed A | 7 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Ablation_Seed_A.zip) |
 | Ablation | ×4, Seed B | 7 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Ablation_Seed_B.zip) |
 
-The eight archives contain 32 original checkpoint files: nine Track N, nine Track H, and fourteen ablation checkpoints. All 32 original files passed local SHA256 verification, strict loading and finite CPU inference. Extract each selected archive into `checkpoints/`, preserving its `track_h/`, `track_n/` or `ablation/` paths. Do not add an extra archive-name directory. Archive-level SHA-256 digests are in [RELEASE_SHA256SUMS.txt](checkpoints/RELEASE_SHA256SUMS.txt); see the [model zoo](checkpoints/README.md) for verification commands. To verify all 32 checkpoints, extract all eight archives and run:
+The eight archives contain 32 original checkpoint files: nine Track N, nine Track H, and fourteen ablation checkpoints. All 32 original files passed local SHA256 verification, strict loading and finite CPU inference. Extract each selected archive into `checkpoints/`, preserving its `track_h/`, `track_n/` or `ablation/` paths. Do not add an extra archive-name directory. Archive-level SHA-256 digests are in [RELEASE_SHA256SUMS.txt](RELEASE_SHA256SUMS.txt); see the [model zoo](checkpoints/README.md) for verification commands. To verify all 32 checkpoints, extract all eight archives and run:
 
 ```bash
 python tools/verify_checkpoints.py --weights checkpoints --smoke
