@@ -1,4 +1,4 @@
-"""Convenience loader for the preserved, scale-specific DRFCA-Net implementations.
+"""Convenience loader for the preserved, scale-specific ReFINE implementations.
 No architecture edits. SHA256 is checked before checkpoint deserialization.
 """
 import hashlib, importlib, json

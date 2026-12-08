@@ -2,7 +2,7 @@
 
 ## Technical status
 
-- [x] Public repository created: [https://github.com/sh3037656-oss/DRFCA-Net](https://github.com/sh3037656-oss/DRFCA-Net).
+- [x] Public repository created: [https://github.com/sh3037656-oss/ReFINE](https://github.com/sh3037656-oss/ReFINE).
 - [x] Repository snapshot contains the source, a single root README, architecture, results, frozen split manifests and CPU workflow.
 - [x] Release v1.0.0 published, as shown by the repository owner; eight checkpoint archives are linked in the README and model zoo.
 - [x] All 32 original local checkpoint files match the pinned SHA-256 identities and passed strict loading and finite CPU inference.
