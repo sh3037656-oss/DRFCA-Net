@@ -26,7 +26,7 @@ def make_model(scale, kind='fca', variant=''):
         raise ValueError('Supported scales: 2, 3, 4; kinds: fca, base')
     suffix = '_v1' if scale == 4 else f'_x{scale}_v1'
     module = importlib.import_module(('gdrnet_fca_model' if kind == 'fca' else 'gdrnet_r_model') + suffix)
-    model = (module.GDRNetFCA if kind == 'fca' else module.GDRNetR)(scale=scale)
+    model = (module.ReFINE if kind == 'fca' else module.GDRNetR)(scale=scale)
     if variant:
         if scale != 4 or kind != 'fca':
             raise ValueError('Archived ablations are x4 FCA only')

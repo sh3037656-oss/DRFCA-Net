@@ -687,7 +687,7 @@ class ForwardConsistencyAdapter(nn.Module):
         return final_sr
 
 
-class GDRNetFCA(nn.Module):
+class ReFINE(nn.Module):
     """
     Proposed model:
 
@@ -802,3 +802,7 @@ def trainable_parameter_count(
         for p in module.parameters()
         if p.requires_grad
     )
+
+
+# Compatibility alias for archived imports.
+GDRNetFCA = ReFINE
