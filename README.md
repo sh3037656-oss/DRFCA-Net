@@ -5,7 +5,7 @@
 
 > Research code and reproducibility package — manuscript in preparation for submission. No publication, DOI, or acceptance is claimed.
 
-Md Sabbir Hossain · Md Raiyan Mahmud · Kalol Roy · Md Khalid Hasan Sakib · Dristi Datta
+[Md Sabbir Hossain](https://orcid.org/0009-0001-7859-6735) · [Md Raiyan Mahmud](https://orcid.org/0009-0007-9197-1599) · [Kalol Roy](https://orcid.org/0009-0002-3927-5290) · [Md Khalid Hasan Sakib](https://orcid.org/0009-0001-0839-9496) · [Dristi Datta](https://orcid.org/0000-0002-9426-9750)
 
 [Method](#method) · [Quick start](#quick-start) · [Results](#representative-results) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Model zoo](checkpoints/README.md) · [Citation](#citation)
 
