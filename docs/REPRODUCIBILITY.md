@@ -10,7 +10,7 @@
 
 Use T4 GPU, internet enabled, FP32; mount original `fast-123`, ablation backup, Track N joint datasets and the optional original comparator checkpoints. Run `DRFCA_Review_6_8_Master_Evaluation_Kaggle.ipynb` and then `DRFCA_R6_R7_Targeted_Repair_Kaggle.ipynb`. The master originally used a rejected spectral metric key; the repair uses `sad` and the correct training hash convention. The archived notebooks automatically inventory files and enforce expected checkpoint hashes. Missing files must be reported, not approximated. Original source contains third-party comparator modules and must be approved before public upload.
 
-The separate 32-file weights archive preserves original bytes for all three scales of Track N and Track H, plus the 14 ablation variants. The three recovered Track N ×4 files match the independent Kaggle evaluation SHA256 registry. The additional ×2/×3 baselines and ×3 joint seeds match their archived per-image evaluation records. The recovery audit is in `results/identity/joint_recovery_audit.json`. Optional comparator weights are not redistributed. Their hashes are recorded in `results/review6_8/EXPECTED_CHECKPOINT_SHA256.json`.
+The eight archives at [release v1.0.0](https://github.com/sh3037656-oss/ReFINE/releases/tag/v1.0.0) together preserve the 32 original checkpoint files and their original bytes for all three scales of Track N and Track H, plus the 14 ablation variants. The three recovered Track N ×4 files match the independent Kaggle evaluation SHA256 registry. The additional ×2/×3 baselines and ×3 joint seeds match their archived per-image evaluation records. The recovery audit is in `results/identity/joint_recovery_audit.json`. Optional comparator weights are not redistributed. Their hashes are recorded in `results/review6_8/EXPECTED_CHECKPOINT_SHA256.json`.
 
 ## Statistical and timing protocols
 
@@ -25,3 +25,6 @@ The private bundle includes archived baseline, joint and staged training scripts
 ## Recovered split manifests
 
 The four original training/evaluation CSVs are now available under [`data/manifests`](../data/manifests/README.md), including a SHA256 and identity audit. The two training manifests match the original joint-training contract. Complete training-pool artifacts and designated development manifests are not supplied by this update; the full training pipeline has not been rerun.
+
+
+**Naming:** The manuscript uses ReFINE. Original notebook filenames and experimental labels are kept exactly as archived so that existing paths, model selectors and recorded evidence remain traceable. See the model-label crosswalk in the results documentation.

@@ -20,4 +20,4 @@ For overlap, CLRS and NWPU use exact decoded RGB SHA256 and 64-bit perceptual ha
 
 ## Frozen manifest recovery
 
-The original 2,250 NWPU and 1,250 CLRS training manifests and 90/50 evaluation manifests are now included under [`data/manifests`](../data/manifests/README.md). Training CSV SHA256 values match the archived DRFCA joint contract; evaluation CSVs match the archived baseline manifests byte-for-byte. No shared stored identifiers or hashes were found within the respective train/evaluation pairs. This is a manifest-level check, not a new image-level audit. Designated development manifests remain unavailable in this update.
+The original 2,250 NWPU and 1,250 CLRS training manifests and 90/50 evaluation manifests are now included under [`data/manifests`](../data/manifests/README.md). Training CSV SHA256 values match the archived ReFINE joint-training contract; evaluation CSVs match the archived baseline manifests byte-for-byte. No shared stored identifiers or hashes were found within the respective train/evaluation pairs. This is a manifest-level check, not a new image-level audit. Designated development manifests remain unavailable in this update.

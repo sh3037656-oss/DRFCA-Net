@@ -20,6 +20,8 @@ ReFINE augments GDRNet-R, a local GDRNet-inspired backbone, with a Forward-Consi
 - **Track H:** staged training; backbone 18,667 updates, followed by 3,111 adapter-only updates (16.7% additional updates).
 - **Evaluation:** synthetic blur/noise, native Sentinel-2 RGB, external UC Merced, controlled ablations, clipping, trustworthiness and input-size-dependent latency.
 
+**Implementation and archival naming.** ReFINE is the manuscript name for the proposed model implemented in this release by the scale-specific `GDRNetFCA` class (`src/gdrnet_fca_model*_v1.py`). The loader uses this class for the `fca` model kind; `GDRNetR` is the paired backbone. Archived experiment labels beginning with `DRFCA`, original checkpoint IDs and archive filenames are retained for traceability and compatibility with the recorded hashes and evaluation scripts. See [results provenance](results/README.md#model-label-crosswalk) for the exact label mapping.
+
 ## Quick start
 
 Python 3.11 or newer is recommended for the standalone inference interface. Install a suitable PyTorch CPU or CUDA wheel, then install the dependencies:
