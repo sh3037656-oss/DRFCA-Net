@@ -1,11 +1,11 @@
 # Model zoo
 
-All 32 original checkpoint files are available in the separately supplied `DRFCA-Net_Original_Checkpoints_32.zip`. The `manifest.json` contains model IDs, scale, path, exact SHA256 digest, byte size and source archive member.
+All 32 original checkpoint files are available in the separately supplied `ReFINE_Original_Checkpoints_32.zip`. The `manifest.json` contains model IDs, scale, path, exact SHA256 digest, byte size and source archive member.
 
 | Protocol | Checkpoints | Count |
 |---|---|---:|
-| Track N | ×2/×3/×4: one GDRNet-R baseline plus two joint DRFCA-Net seeds per scale | 9 |
-| Track H | ×2/×3/×4: one GDRNet-R baseline plus two staged DRFCA-Net seeds per scale | 9 |
+| Track N | ×2/×3/×4: one GDRNet-R baseline plus two joint ReFINE seeds per scale | 9 |
+| Track H | ×2/×3/×4: one GDRNet-R baseline plus two staged ReFINE seeds per scale | 9 |
 | Ablation | ×4: seven adapter configurations, two seeds each; baseline reused | 14 |
 | Total | Original checkpoint files (not 32 independent training runs) | 32 |
 

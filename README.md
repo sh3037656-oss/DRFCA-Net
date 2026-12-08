@@ -1,5 +1,5 @@
-# DRFCA-Net
-[![CPU model smoke tests](https://github.com/sh3037656-oss/DRFCA-Net/actions/workflows/smoke.yml/badge.svg)](https://github.com/sh3037656-oss/DRFCA-Net/actions/workflows/smoke.yml)
+# ReFINE
+[![CPU model smoke tests](https://github.com/sh3037656-oss/ReFINE/actions/workflows/smoke.yml/badge.svg)](https://github.com/sh3037656-oss/ReFINE/actions/workflows/smoke.yml)
 
 **Degradation-guided residual correction for blind remote sensing image super-resolution**
 
@@ -9,11 +9,11 @@ Md Sabbir Hossain · Md Raiyan Mahmud · Kalol Roy · Md Khalid Hasan Sakib · D
 
 [Method](#method) · [Quick start](#quick-start) · [Results](#representative-results) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Model zoo](checkpoints/README.md) · [Citation](#citation)
 
-![DRFCA-Net architecture](assets/architecture.png)
+![ReFINE architecture](assets/architecture.png)
 
 ## Method
 
-DRFCA-Net augments GDRNet-R, a local GDRNet-inspired backbone, with a Forward-Consistency Adapter (FCA). Eight fixed Gaussian hypotheses project a preliminary HR reconstruction into the LR domain. Degradation-conditioned weighting, residual and disagreement evidence, and bounded feature modulation guide a compact additive correction. The hypotheses are not estimates of the true physical kernel. Training uses RGB L1 reconstruction, not an auxiliary forward-consistency loss.
+ReFINE augments GDRNet-R, a local GDRNet-inspired backbone, with a Forward-Consistency Adapter (FCA). Eight fixed Gaussian hypotheses project a preliminary HR reconstruction into the LR domain. Degradation-conditioned weighting, residual and disagreement evidence, and bounded feature modulation guide a compact additive correction. The hypotheses are not estimates of the true physical kernel. Training uses RGB L1 reconstruction, not an auxiliary forward-consistency loss.
 
 - **Scales:** ×2, ×3 and ×4; separate archived implementations.
 - **Track N:** joint end-to-end training; 18,667 optimizer updates.
@@ -29,18 +29,18 @@ python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-Download the checkpoint archives from [v1.0.0 — Pretrained Models](https://github.com/sh3037656-oss/DRFCA-Net/releases/tag/v1.0.0). Choose the required scale and protocol; there is no need to download all eight archives for single-model inference.
+Download the checkpoint archives from [v1.0.0 — Pretrained Models](https://github.com/sh3037656-oss/ReFINE/releases/tag/v1.0.0). Choose the required scale and protocol; there is no need to download all eight archives for single-model inference.
 
 | Protocol | Scale / seed | Files | Archive |
 |---|---|---:|---|
-| Track N | ×2 | 3 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Track_N_x2.zip) |
-| Track N | ×3 | 3 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Track_N_x3.zip) |
-| Track N | ×4 | 3 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Track_N_x4.zip) |
-| Track H | ×2 | 3 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Track_H_x2.zip) |
-| Track H | ×3 | 3 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Track_H_x3.zip) |
-| Track H | ×4 | 3 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Track_H_x4.zip) |
-| Ablation | ×4, Seed A | 7 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Ablation_Seed_A.zip) |
-| Ablation | ×4, Seed B | 7 | [Download](https://github.com/sh3037656-oss/DRFCA-Net/releases/download/v1.0.0/DRFCA_Checkpoints_Ablation_Seed_B.zip) |
+| Track N | ×2 | 3 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Track_N_x2.zip) |
+| Track N | ×3 | 3 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Track_N_x3.zip) |
+| Track N | ×4 | 3 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Track_N_x4.zip) |
+| Track H | ×2 | 3 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Track_H_x2.zip) |
+| Track H | ×3 | 3 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Track_H_x3.zip) |
+| Track H | ×4 | 3 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Track_H_x4.zip) |
+| Ablation | ×4, Seed A | 7 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Ablation_Seed_A.zip) |
+| Ablation | ×4, Seed B | 7 | [Download](https://github.com/sh3037656-oss/ReFINE/releases/download/v1.0.0/DRFCA_Checkpoints_Ablation_Seed_B.zip) |
 
 The eight archives contain 32 original checkpoint files: nine Track N, nine Track H, and fourteen ablation checkpoints. All 32 original files passed local SHA256 verification, strict loading and finite CPU inference. Extract each selected archive into `checkpoints/`, preserving its `track_h/`, `track_n/` or `ablation/` paths. Do not add an extra archive-name directory. Archive-level SHA-256 digests are in [RELEASE_SHA256SUMS.txt](checkpoints/RELEASE_SHA256SUMS.txt); see the [model zoo](checkpoints/README.md) for verification commands. To verify all 32 checkpoints, extract all eight archives and run:
 
@@ -85,7 +85,7 @@ The proposed model improves selected trustworthiness measures relative to its ba
 
 ### Model size and latency
 
-| Scale | GDRNet-R parameters | DRFCA-Net parameters |
+| Scale | GDRNet-R parameters | ReFINE parameters |
 |---|---:|---:|
 | ×2 | 1,467,724 | 1,521,920 |
 | ×3 | 1,476,379 | 1,539,230 |
@@ -127,4 +127,4 @@ Use [CITATION.cff](CITATION.cff) for the research software draft. The manuscript
 
 ## License and release status
 
-The repository and [v1.0.0 checkpoint release](https://github.com/sh3037656-oss/DRFCA-Net/releases/tag/v1.0.0) are research resources accompanying a manuscript in preparation. No open-source license is currently specified; public access does not grant unrestricted permission to reuse or redistribute the code or weights. Contact the authors about permissions. No MIT license has been assumed from FAHRNet. See [release checklist](docs/RELEASE_CHECKLIST.md). Original Kaggle training and full evaluation notebooks are retained in the separate private reproducibility bundle pending redistribution review; they are not claimed to be standalone retraining scripts.
+The repository and [v1.0.0 checkpoint release](https://github.com/sh3037656-oss/ReFINE/releases/tag/v1.0.0) are research resources accompanying a manuscript in preparation. No open-source license is currently specified; public access does not grant unrestricted permission to reuse or redistribute the code or weights. Contact the authors about permissions. No MIT license has been assumed from FAHRNet. See [release checklist](docs/RELEASE_CHECKLIST.md). Original Kaggle training and full evaluation notebooks are retained in the separate private reproducibility bundle pending redistribution review; they are not claimed to be standalone retraining scripts.
